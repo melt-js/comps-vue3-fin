@@ -1,0 +1,16 @@
+{
+  "protocol": "melt-vtj/1",
+  "package": "@melt-js/comps-vue3-fin",
+  "version": "2026.12.8-2",
+  "library": "MeltCompsVue3Fin",
+  "assetsLibrary": "MeltCompsVue3FinMaterial",
+  "components": [
+    "FinAmount",
+    "FinKpiCard",
+    "FinSparkline",
+    "FinApp"
+  ],
+  "material": "e9265a7d72a0d448/material.js",
+  "hel": "e9265a7d72a0d448/hel.js",
+  "umd": "e9265a7d72a0d448/umd.js"
+}

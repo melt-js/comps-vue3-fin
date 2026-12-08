@@ -1,1 +1,1 @@
-import{exposeLib as i}from"hel-lib-proxy";const o="comps-vue3-fin",n=i(o),p=n.FinAmount,t=n.FinKpiCard,s=n.FinSparkline,c=n.App;export{c as App,p as FinAmount,t as FinKpiCard,s as FinSparkline,n as default,n as dtlib};
+import{exposeLib as i}from"hel-lib-proxy";const o="comps-vue3-fin",n=i(o),p=n.FinAmount,t=n.FinKpiCard,s=n.FinSparkline,F=n.FinApp;export{p as FinAmount,F as FinApp,t as FinKpiCard,s as FinSparkline,n as default,n as dtlib};
